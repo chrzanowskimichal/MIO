@@ -1,0 +1,16 @@
+message_id,label,spam_probability_mean,error,non_ascii_share,subject
+4eaf78b47fbd9e66,spam,0.2303357881555817,0.7696642118444184,0.0,Subject: SPS se odrekao Slobodana Milosevica
+20798f3717d4804d,spam,0.4669401922915303,0.5330598077084697,0.0,Subject: link to my webcam you wanted 
+33592bd3e301eeee,spam,0.4752463737683163,0.5247536262316836,0.002591419522027066,Subject: [ILUG] (no subject)
+7944c27d25d29dca,ham,0.5100847393360077,0.5100847393360077,0.0009962143853357243,Subject: DataPower announces XML-in-silicon
+bae0737b03aaf617,spam,0.5328765357415437,0.4671234642584563,0.0,Subject: Not too old to put out!                   26792
+1538a13ca53ce49e,spam,0.5482075279625269,0.4517924720374731,0.0012664640324214793,Subject: Best news yet
+1161b7ecff00c841,spam,0.5602371121261258,0.4397628878738742,0.0,"Subject: Powerball Results Saturday September 14, 2002 Estimated Jackpot $100 Million"
+3cad3aee42df5b21,spam,0.5800004877356393,0.4199995122643607,0.0,Subject: [ILUG] enter Chinese market
+ce309c66ea78378b,ham,0.4007976193622976,0.4007976193622976,0.0,Subject: [zzzzteana] must see
+c69499c749040caa,spam,0.6179262663664933,0.3820737336335067,0.0,Subject: Low Price Smokes
+1b5d3beaac72beba,spam,0.618684471664728,0.38131552833527205,0.0,Subject: A CRY FOR HELP
+3185f52f58845f1f,ham,0.3605183105403239,0.3605183105403239,0.0,Subject: [SAdev] [Bug 813] add Bayesian spam filtering
+9a619e273d65e80f,ham,0.35617935627034336,0.35617935627034336,0.0,Subject: Re: [SAtalk] Highest-scoring false positive
+54f057f40dd54374,ham,0.3517968702712229,0.3517968702712229,0.0,Subject: Human-chimp DNA difference trebled
+ce719ce869b19bbe,ham,0.346448056668882,0.346448056668882,0.0,Subject: [ILUG] Can I be added to your email distribution lists?
