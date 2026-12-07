@@ -1,0 +1,5 @@
+text,grouping,ap_mean
+raw,False,0.992421724136622
+raw,True,0.9912299750565339
+cleaned,False,0.9954626319492249
+cleaned,True,0.9950525941920383

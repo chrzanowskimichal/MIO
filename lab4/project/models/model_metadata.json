@@ -1,0 +1,11 @@
+{
+  "model": "logreg",
+  "C": 10.0,
+  "threshold": 0.4497420304458731,
+  "train_rows": 180,
+  "train_sha256": "c5d3e91e9ba758b8499bc825b34ce1f8f8392c31cb7205b3e3f3f122f51444e5",
+  "vocabulary_size": 7086,
+  "python": "3.13.11",
+  "scikit_learn": "1.9.1",
+  "numpy": "2.5.5"
+}

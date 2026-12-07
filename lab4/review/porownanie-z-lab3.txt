@@ -1,0 +1,4 @@
+Pełny przebieg poprawionego kodu w kopii projektu: prepare, cv, train, evaluate.
+prepared/: identyczne z lab3/project/prepared
+results/: identyczne z lab3/project/results
+models/: identyczne z lab3/project/models

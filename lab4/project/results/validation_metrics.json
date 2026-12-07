@@ -1,0 +1,38 @@
+{
+  "full": {
+    "rows": 60,
+    "spam": 20,
+    "pr_auc": 1.0000000000000002,
+    "pr_auc_ci95": [
+      0.9999999999999998,
+      1.0000000000000002
+    ],
+    "threshold": 0.4497420304458731,
+    "precision": 1.0,
+    "recall": 1.0,
+    "confusion": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40
+    }
+  },
+  "without_near_duplicates": {
+    "rows": 55,
+    "spam": 15,
+    "pr_auc": 1.0,
+    "pr_auc_ci95": [
+      0.9999999999999998,
+      1.0000000000000002
+    ],
+    "threshold": 0.4497420304458731,
+    "precision": 1.0,
+    "recall": 1.0,
+    "confusion": {
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "tn": 40
+    }
+  }
+}

@@ -1,0 +1,21 @@
+== dostarczony model (fit zablokowany) a zapisane przewidywania
+wierszy: 60 | etykiety zgodne z danymi: True
+max różnica prawdopodobieństw: 0.0
+
+== niewinne wiadomości napisane na potrzeby przeglądu (to nie jest próba losowa)
+raport przed spotkaniem          spam 0.653
+pytanie o fakturę                spam 0.798
+odpowiedź o raporcie             spam 0.599
+bez your/our i !                 ham  0.290
+grant i impreza                  spam 0.532
+kolacja                          ham  0.235
+
+== warianty tego samego spamu
+oryginał                         spam 0.649
+pusta linia przed nagłówkiem     spam 0.924
+subject: małą literą             spam 0.924
+linia stopki na początku         ham  0.276
+treść, stopka, krótki ogon       ham  0.283
+
+== CSV z jedną pustą wiadomością
+przerwane, brak pliku wynikowego: b: Wiadomość nie zawiera tekstu do klasyfikacji

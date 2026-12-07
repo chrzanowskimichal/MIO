@@ -1,0 +1,10 @@
+FAILED tests/test_preprocess.py::test_footer_marker_without_preceding_content_keeps_body
+FAILED tests/test_preprocess.py::test_footer_marker_followed_by_long_text_keeps_body
+FAILED tests/test_preprocess.py::test_subject_header_variants_are_equivalent[subject:]
+FAILED tests/test_preprocess.py::test_subject_header_variants_are_equivalent[SUBJECT:]
+FAILED tests/test_preprocess.py::test_subject_header_variants_are_equivalent[\nSubject:]
+FAILED tests/test_preprocess.py::test_subject_header_variants_are_equivalent[\ufeffSubject:]
+FAILED tests/test_preprocess.py::test_subject_header_variants_are_equivalent[  Subject:]
+FAILED tests/test_preprocess.py::test_exclamation_after_url_is_kept - Asserti...
+FAILED tests/test_model.py::test_empty_row_does_not_abort_batch - ValueError:...
+9 failed, 13 passed in 2.19s

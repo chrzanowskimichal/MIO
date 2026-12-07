@@ -1,0 +1,1 @@
+"""Lokalny prototyp klasyfikatora spamu."""
