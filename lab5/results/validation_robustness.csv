@@ -1,0 +1,4 @@
+variant,correct,total,accuracy,median_sq_distance,rbf_similarity_at_median,predicted_9
+original,196,200,0.9800,0.00,1.000,23
+shift_right_1px,92,200,0.4600,9.78,0.053,96
+contrast_x0.5,173,200,0.8650,3.77,0.322,33

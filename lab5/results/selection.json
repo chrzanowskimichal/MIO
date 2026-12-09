@@ -1,0 +1,23 @@
+{
+  "chosen": "svm_rbf",
+  "best_per_family": {
+    "knn": {
+      "params": {
+        "k": 1
+      },
+      "correct": 193,
+      "accuracy": 0.965,
+      "macro_f1": 0.9652105482593288
+    },
+    "svm_rbf": {
+      "params": {
+        "C": 10,
+        "gamma": 0.3
+      },
+      "correct": 196,
+      "accuracy": 0.98,
+      "macro_f1": 0.9803278211672994
+    }
+  },
+  "model_sha256": "3ba766bb5676b670947ec15956afa6f3c5d198272358a37b54944ae5ce7301fe"
+}

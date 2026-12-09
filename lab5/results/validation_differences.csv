@@ -1,0 +1,10 @@
+image_id,image_path,label,knn,svm_rbf
+digit-3dca758e468c,images/digit-3dca758e468c.png,5,9,5
+digit-16f042b319a2,images/digit-16f042b319a2.png,5,9,5
+digit-09435dfabf79,images/digit-09435dfabf79.png,1,9,9
+digit-482b447dae2f,images/digit-482b447dae2f.png,2,2,9
+digit-8eb7a51a7782,images/digit-8eb7a51a7782.png,5,9,5
+digit-4372983ea6ed,images/digit-4372983ea6ed.png,8,1,8
+digit-8f06f1bfc4f7,images/digit-8f06f1bfc4f7.png,5,5,9
+digit-759c0be23b3e,images/digit-759c0be23b3e.png,5,9,5
+digit-542e2b56f1d7,images/digit-542e2b56f1d7.png,4,6,6
